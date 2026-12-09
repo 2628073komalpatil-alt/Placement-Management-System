@@ -1,6 +1,7 @@
-Name
-Placement Management System
+Name :- Placement Management System
 
-Technologies 
-HTML
+Technologies :- HTML
 
+About :- this is Placement Management System
+
+Author :- Komal patil
